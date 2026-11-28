@@ -1,0 +1,15 @@
+img {
+    max-height: 200px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;   
+    overflow: hidden;      
+    text-overflow: ellipsis;
+}
+
+.nav-link i {
+    margin-right: 8px;
+}

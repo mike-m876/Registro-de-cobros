@@ -1,0 +1,14 @@
+.nav {
+    background-color: #999999;
+    border: 2px solid black;
+    height: 50px;
+}
+
+.card{
+    width: 18rem !important;
+    height: max-content !important;
+}
+
+i {
+    font-size: 50px !important;
+}

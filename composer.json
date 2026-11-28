@@ -1,0 +1,13 @@
+{
+    "name": "mikej/src",
+    "description": "Sistema de registro de cobros",
+    "type": "project",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.3",
+        "phpmailer/phpmailer": "^6.10",
+        "vlucas/phpdotenv": "^5.6",
+        "tecnickcom/tcpdf": "^6.10"
+    }
+}

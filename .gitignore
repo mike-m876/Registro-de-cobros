@@ -1,0 +1,6 @@
+.env
+.vscode/
+vendor/
+*.log
+data/*
+!data/.htaccess
